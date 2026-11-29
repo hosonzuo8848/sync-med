@@ -1,0 +1,184 @@
+{
+ "extra": {
+  "actions": {
+   "cancelled": 0,
+   "failure": 0,
+   "per_workflow": {},
+   "success": 0,
+   "total": 0
+  },
+  "attendance": {
+   "expected": 1,
+   "missing": [
+    "2026-11-30"
+   ],
+   "present": []
+  },
+  "traffic": {
+   "err": null,
+   "funnel": {
+    "content": 32209,
+    "logged_in": 14,
+    "nonbot": 63899,
+    "raw": 469975
+   },
+   "pages": [
+    {
+     "by_country": "CN:1220, HK:905, US:885, SG:737, MX:331, FR:50",
+     "ips": 4128,
+     "name": "阅读器",
+     "path": "/reader%"
+    },
+    {
+     "by_country": "US:21, GB:5, PL:2, DE:2, CN:2, CA:2",
+     "ips": 34,
+     "name": "星图",
+     "path": "/starmap%"
+    },
+    {
+     "by_country": "US:17, GB:5, DE:3, PL:2, CA:2, T1:1",
+     "ips": 30,
+     "name": "寻脉",
+     "path": "/xunmai%"
+    },
+    {
+     "by_country": "US:7",
+     "ips": 7,
+     "name": "本草",
+     "path": "/bencao%"
+    },
+    {
+     "by_country": "CN:1538, US:1442, HK:1392, SG:1163, MX:544, FR:134",
+     "ips": 6213,
+     "name": "方剂",
+     "path": "/fangji%"
+    },
+    {
+     "by_country": "CN:99, US:29, HK:18, SG:12, NZ:1, MX:1",
+     "ips": 160,
+     "name": "全文",
+     "path": "/text%"
+    }
+   ],
+   "window": "2026-11-06"
+  }
+ },
+ "generated_at": "2026-11-30T05:38:22.894167+08:00",
+ "key": "2026-W49",
+ "metrics": {
+  "cand_pending": {
+   "err": null,
+   "value": 5777
+  },
+  "daodu_total": {
+   "err": null,
+   "value": 1953
+  },
+  "formulas_books": {
+   "err": null,
+   "value": 1210
+  },
+  "formulas_names": {
+   "err": null,
+   "value": 44563
+  },
+  "formulas_total": {
+   "err": null,
+   "value": 98174
+  },
+  "graph_edges": {
+   "err": null,
+   "value": 161583
+  },
+  "graph_edges_tier1": {
+   "err": null,
+   "value": 1056
+  },
+  "graph_nodes": {
+   "err": null,
+   "value": 53453
+  },
+  "gufang_lib": {
+   "err": null,
+   "value": 0
+  },
+  "guji_visible": {
+   "err": null,
+   "value": 6925
+  },
+  "med_visible": {
+   "err": null,
+   "value": 60512
+  },
+  "pub_drift_ai_ok": {
+   "err": null,
+   "value": 0
+  },
+  "pub_drift_rows": {
+   "err": null,
+   "value": 0
+  },
+  "pub_v1_rows": {
+   "err": null,
+   "value": 86883
+  },
+  "pub_v2_gate": {
+   "err": null,
+   "value": 13431
+  },
+  "wiki_pages_facts": {
+   "err": null,
+   "value": 28915
+  },
+  "wiki_pages_published": {
+   "err": null,
+   "value": 26290
+  }
+ },
+ "period": "weekly",
+ "range": [
+  "2026-11-30",
+  "2026-12-06"
+ ],
+ "run_id": "46313198759",
+ "tables": {
+  "daodu_by_ver": {
+   "err": null,
+   "rows": [
+    {
+     "k": "daodu-v3-ragground",
+     "n": 898
+    },
+    {
+     "k": "daodu-v3-corpus-batch",
+     "n": 893
+    },
+    {
+     "k": "daodu-multi-v1",
+     "n": 162
+    }
+   ]
+  },
+  "med_by_collection": {
+   "err": null,
+   "rows": [
+    {
+     "k": "overseas",
+     "n": 33331
+    },
+    {
+     "k": "overseas_guji",
+     "n": 26895
+    },
+    {
+     "k": "fojing",
+     "n": 273
+    },
+    {
+     "k": "nonmed_junk",
+     "n": 13
+    }
+   ]
+  }
+ }
+}
