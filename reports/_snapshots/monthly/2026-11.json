@@ -1,0 +1,606 @@
+{
+ "extra": {
+  "actions": {
+   "cancelled": 28,
+   "failure": 360,
+   "per_workflow": {
+    "Authoritative Ingest": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 79,
+     "other": 1,
+     "success": 78
+    },
+    "Competitor & Regulatory Radar": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 4,
+     "other": 0,
+     "success": 4
+    },
+    "Content Factory": {
+     "cancelled": 0,
+     "failure": 1,
+     "n": 84,
+     "other": 0,
+     "success": 83
+    },
+    "Evolve Adopt": {
+     "cancelled": 18,
+     "failure": 0,
+     "n": 30,
+     "other": 0,
+     "success": 12
+    },
+    "Evolve Controller": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 63,
+     "other": 1,
+     "success": 62
+    },
+    "Evolve Race": {
+     "cancelled": 0,
+     "failure": 3,
+     "n": 5,
+     "other": 0,
+     "success": 2
+    },
+    "Gitleaks": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 77,
+     "other": 1,
+     "success": 76
+    },
+    "Graph Community": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 29,
+     "other": 0,
+     "success": 29
+    },
+    "IndexNow Push (主动推送收录)": {
+     "cancelled": 0,
+     "failure": 12,
+     "n": 29,
+     "other": 0,
+     "success": 17
+    },
+    "Intel Radar Daily Report v3": {
+     "cancelled": 0,
+     "failure": 18,
+     "n": 30,
+     "other": 0,
+     "success": 12
+    },
+    "Judge Scorecard": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 5,
+     "other": 0,
+     "success": 5
+    },
+    "NVIDIA Model Probe": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 1,
+     "other": 0,
+     "success": 1
+    },
+    "Prewarm Embed Cache (寻脉预热)": {
+     "cancelled": 0,
+     "failure": 5,
+     "n": 5,
+     "other": 0,
+     "success": 0
+    },
+    "Radar Race": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 30,
+     "other": 0,
+     "success": 30
+    },
+    "Review Drain": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 66,
+     "other": 0,
+     "success": 66
+    },
+    "Search Index": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 29,
+     "other": 0,
+     "success": 29
+    },
+    "clean-embed-ingest": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 63,
+     "other": 0,
+     "success": 63
+    },
+    "code-self-audit": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 5,
+     "other": 0,
+     "success": 5
+    },
+    "ctext_harvest": {
+     "cancelled": 0,
+     "failure": 7,
+     "n": 78,
+     "other": 0,
+     "success": 71
+    },
+    "fleet-health": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 91,
+     "other": 1,
+     "success": 90
+    },
+    "forge-smoke": {
+     "cancelled": 0,
+     "failure": 29,
+     "n": 29,
+     "other": 0,
+     "success": 0
+    },
+    "frontend-sentinel": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 77,
+     "other": 0,
+     "success": 77
+    },
+    "gen-thumbs": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 91,
+     "other": 0,
+     "success": 91
+    },
+    "gen-thumbs-fast": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 86,
+     "other": 0,
+     "success": 86
+    },
+    "geo-watch": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 5,
+     "other": 0,
+     "success": 5
+    },
+    "guard-no-list-objects": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 47,
+     "other": 0,
+     "success": 47
+    },
+    "guji-health": {
+     "cancelled": 3,
+     "failure": 0,
+     "n": 29,
+     "other": 0,
+     "success": 26
+    },
+    "gw-registry-sync": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 29,
+     "other": 0,
+     "success": 29
+    },
+    "gw-snapshot": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 105,
+     "other": 0,
+     "success": 105
+    },
+    "herb-norm-s3": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 97,
+     "other": 0,
+     "success": 97
+    },
+    "intel-compile": {
+     "cancelled": 0,
+     "failure": 1,
+     "n": 60,
+     "other": 0,
+     "success": 59
+    },
+    "intel-zh-feeds": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 86,
+     "other": 2,
+     "success": 84
+    },
+    "lane-probe": {
+     "cancelled": 0,
+     "failure": 1,
+     "n": 30,
+     "other": 1,
+     "success": 28
+    },
+    "make_video": {
+     "cancelled": 0,
+     "failure": 10,
+     "n": 30,
+     "other": 0,
+     "success": 20
+    },
+    "metrics-card": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 29,
+     "other": 0,
+     "success": 29
+    },
+    "ocr-quality": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 30,
+     "other": 1,
+     "success": 29
+    },
+    "ocr-quality-audit": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 5,
+     "other": 0,
+     "success": 5
+    },
+    "ocr-release": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 30,
+     "other": 0,
+     "success": 30
+    },
+    "ocr-to-rag": {
+     "cancelled": 0,
+     "failure": 1,
+     "n": 68,
+     "other": 1,
+     "success": 66
+    },
+    "pan-audit": {
+     "cancelled": 2,
+     "failure": 3,
+     "n": 29,
+     "other": 0,
+     "success": 24
+    },
+    "pan-inventory": {
+     "cancelled": 5,
+     "failure": 0,
+     "n": 5,
+     "other": 0,
+     "success": 0
+    },
+    "pan-register": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 30,
+     "other": 0,
+     "success": 30
+    },
+    "pan-tidy": {
+     "cancelled": 0,
+     "failure": 3,
+     "n": 69,
+     "other": 1,
+     "success": 65
+    },
+    "r2-usage-audit": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 30,
+     "other": 0,
+     "success": 30
+    },
+    "report-daily": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 29,
+     "other": 1,
+     "success": 28
+    },
+    "report-monthly": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 1,
+     "other": 0,
+     "success": 1
+    },
+    "report-weekly": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 5,
+     "other": 0,
+     "success": 5
+    },
+    "sueai-council": {
+     "cancelled": 0,
+     "failure": 13,
+     "n": 32,
+     "other": 0,
+     "success": 19
+    },
+    "百家论道内容工厂": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 89,
+     "other": 1,
+     "success": 88
+    },
+    "评论区吵架引擎": {
+     "cancelled": 0,
+     "failure": 86,
+     "n": 86,
+     "other": 0,
+     "success": 0
+    },
+    "💰 Intake Sentry · 内测申请哨兵": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 89,
+     "other": 0,
+     "success": 89
+    },
+    "📏 Gold Set Full · 金标全量评测": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 5,
+     "other": 0,
+     "success": 5
+    },
+    "🔌 Gateway Sentry · 网关链头哨兵": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 89,
+     "other": 0,
+     "success": 89
+    },
+    "🔍 本地-GitHub 一致性审计": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 4,
+     "other": 0,
+     "success": 4
+    },
+    "🚨 Compliance Line · 合规红线独立闸": {
+     "cancelled": 0,
+     "failure": 25,
+     "n": 30,
+     "other": 0,
+     "success": 5
+    },
+    "🛡️ Fleet Watch": {
+     "cancelled": 0,
+     "failure": 1,
+     "n": 84,
+     "other": 0,
+     "success": 83
+    }
+   },
+   "success": 2500,
+   "total": 2500
+  },
+  "attendance": {
+   "expected": 30,
+   "missing": [
+    "2026-11-01",
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-05",
+    "2026-11-06",
+    "2026-11-07",
+    "2026-11-08",
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-14",
+    "2026-11-15",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-21",
+    "2026-11-22",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30"
+   ],
+   "present": []
+  },
+  "traffic": {
+   "err": null,
+   "funnel": {
+    "content": 48644,
+    "logged_in": 14,
+    "nonbot": 93107,
+    "raw": 607235
+   },
+   "pages": [
+    {
+     "by_country": "CN:1249, HK:931, US:902, SG:759, MX:346, BR:73",
+     "ips": 4260,
+     "name": "阅读器",
+     "path": "/reader%"
+    },
+    {
+     "by_country": "US:22, GB:5, CN:5, FR:3, DE:3, CA:3",
+     "ips": 41,
+     "name": "星图",
+     "path": "/starmap%"
+    },
+    {
+     "by_country": "US:17, GB:5, DE:4, FR:3, CA:3, BD:3",
+     "ips": 35,
+     "name": "寻脉",
+     "path": "/xunmai%"
+    },
+    {
+     "by_country": "US:7",
+     "ips": 7,
+     "name": "本草",
+     "path": "/bencao%"
+    },
+    {
+     "by_country": "CN:1896, US:1894, HK:1548, SG:1408, BR:728, MX:714",
+     "ips": 8188,
+     "name": "方剂",
+     "path": "/fangji%"
+    },
+    {
+     "by_country": "CN:99, US:31, BR:23, HK:18, SG:12, CO:8",
+     "ips": 191,
+     "name": "全文",
+     "path": "/text%"
+    }
+   ],
+   "window": "2026-10-31"
+  }
+ },
+ "generated_at": "2026-12-02T00:52:02.005318+08:00",
+ "key": "2026-11",
+ "metrics": {
+  "cand_pending": {
+   "err": null,
+   "value": 5777
+  },
+  "daodu_total": {
+   "err": null,
+   "value": 1953
+  },
+  "formulas_books": {
+   "err": null,
+   "value": 1210
+  },
+  "formulas_names": {
+   "err": null,
+   "value": 44563
+  },
+  "formulas_total": {
+   "err": null,
+   "value": 98174
+  },
+  "graph_edges": {
+   "err": null,
+   "value": 161583
+  },
+  "graph_edges_tier1": {
+   "err": null,
+   "value": 1056
+  },
+  "graph_nodes": {
+   "err": null,
+   "value": 53453
+  },
+  "gufang_lib": {
+   "err": null,
+   "value": 0
+  },
+  "guji_visible": {
+   "err": null,
+   "value": 6925
+  },
+  "med_visible": {
+   "err": null,
+   "value": 60512
+  },
+  "pub_drift_ai_ok": {
+   "err": null,
+   "value": 0
+  },
+  "pub_drift_rows": {
+   "err": null,
+   "value": 0
+  },
+  "pub_v1_rows": {
+   "err": null,
+   "value": 86883
+  },
+  "pub_v2_gate": {
+   "err": null,
+   "value": 13431
+  },
+  "wiki_pages_facts": {
+   "err": null,
+   "value": 28931
+  },
+  "wiki_pages_published": {
+   "err": null,
+   "value": 26741
+  }
+ },
+ "period": "monthly",
+ "range": [
+  "2026-11-01",
+  "2026-11-30"
+ ],
+ "run_id": "46695972566",
+ "tables": {
+  "daodu_by_ver": {
+   "err": null,
+   "rows": [
+    {
+     "k": "daodu-v3-ragground",
+     "n": 898
+    },
+    {
+     "k": "daodu-v3-corpus-batch",
+     "n": 893
+    },
+    {
+     "k": "daodu-multi-v1",
+     "n": 162
+    }
+   ]
+  },
+  "med_by_collection": {
+   "err": null,
+   "rows": [
+    {
+     "k": "overseas",
+     "n": 33331
+    },
+    {
+     "k": "overseas_guji",
+     "n": 26895
+    },
+    {
+     "k": "fojing",
+     "n": 273
+    },
+    {
+     "k": "nonmed_junk",
+     "n": 13
+    }
+   ]
+  }
+ }
+}
