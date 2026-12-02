@@ -1,0 +1,10 @@
+{
+ "module": "OCR产线",
+ "verdict": "skip",
+ "metric": "OCR转换准确率",
+ "how": "使用MinerU进行PDF转Markdown和JSON",
+ "effort": "小",
+ "current": "古籍扫描件转文字",
+ "beats": "PDF格式识别和结构化处理能力",
+ "why": "MinerU专注于PDF到Markdown和JSON的转换，而非古籍文本识别"
+}

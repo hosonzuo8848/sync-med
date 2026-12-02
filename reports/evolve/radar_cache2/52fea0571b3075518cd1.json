@@ -1,0 +1,10 @@
+{
+ "module": "检索路由",
+ "verdict": "skip",
+ "metric": "检索召回率",
+ "how": "集成Elasticsearch进行全文检索",
+ "effort": "中",
+ "current": "暂无",
+ "beats": "Elasticsearch在全文检索和搜索性能上具有优势",
+ "why": "已在家底：公认头牌搜索集群"
+}

@@ -1,0 +1,10 @@
+{
+ "module": "OCR产线",
+ "verdict": "skip",
+ "metric": "字符错误率",
+ "how": "使用预训练模型和优化参数",
+ "effort": "中",
+ "current": "Tesseract OCR",
+ "beats": "在字符识别准确率上",
+ "why": "已在家底：我们已经在使用Tesseract OCR"
+}

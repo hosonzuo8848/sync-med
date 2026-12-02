@@ -1,0 +1,10 @@
+{
+ "module": "知识图谱星图",
+ "verdict": "adopt",
+ "metric": "图谱构建效率",
+ "how": "使用MinHash/LSH进行实体消歧",
+ "effort": "中",
+ "current": "sue_graph_nodes/edges",
+ "beats": "实体消歧速度和准确性",
+ "why": "MinHash/LSH在处理大规模数据时表现优异"
+}
