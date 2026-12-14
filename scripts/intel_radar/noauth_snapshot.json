@@ -11,6 +11,12 @@
   "note": "Local passthrough — runs the Augment CLI (`auggie`) on this machine. Auth is handled by `auggie login`, not OmniRoute.",
   "website": "https://augmentcode.com"
  },
+ "bilibili-index-translate": {
+  "hasFree": true,
+  "noAuth": true,
+  "note": "Bilibili documents a free public translation API that needs no API key. No usage cap or API terms are published (checked 2026-12-07).",
+  "website": "https://index-translate.bilibili.com"
+ },
  "cloudflare-playground": {
   "hasFree": true,
   "noAuth": true,
