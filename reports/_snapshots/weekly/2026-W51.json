@@ -1,0 +1,241 @@
+{
+ "extra": {
+  "actions": {
+   "cancelled": 0,
+   "failure": 2,
+   "per_workflow": {
+    "Authoritative Ingest": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 1,
+     "other": 0,
+     "success": 1
+    },
+    "Content Factory": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 1,
+     "other": 0,
+     "success": 1
+    },
+    "Evolve Race": {
+     "cancelled": 0,
+     "failure": 1,
+     "n": 1,
+     "other": 0,
+     "success": 0
+    },
+    "frontend-sentinel": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 1,
+     "other": 0,
+     "success": 1
+    },
+    "gw-snapshot": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 1,
+     "other": 0,
+     "success": 1
+    },
+    "report-weekly": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 1,
+     "other": 1,
+     "success": 0
+    },
+    "💰 Intake Sentry · 内测申请哨兵": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 1,
+     "other": 0,
+     "success": 1
+    },
+    "🛡️ Fleet Watch": {
+     "cancelled": 0,
+     "failure": 0,
+     "n": 1,
+     "other": 0,
+     "success": 1
+    }
+   },
+   "success": 8,
+   "total": 11
+  },
+  "attendance": {
+   "expected": 1,
+   "missing": [
+    "2026-12-14"
+   ],
+   "present": []
+  },
+  "traffic": {
+   "err": null,
+   "funnel": {
+    "content": 77407,
+    "logged_in": 1,
+    "nonbot": 101278,
+    "raw": 419399
+   },
+   "pages": [
+    {
+     "by_country": "CN:2598, HK:2248, SG:1874, US:1599, MX:800, FR:257",
+     "ips": 9376,
+     "name": "阅读器",
+     "path": "/reader%"
+    },
+    {
+     "by_country": "US:17, CN:10, GB:4, CA:3, SG:2, NL:2",
+     "ips": 38,
+     "name": "星图",
+     "path": "/starmap%"
+    },
+    {
+     "by_country": "US:12, GB:4, CN:4, CA:3, NL:2, DE:2",
+     "ips": 27,
+     "name": "寻脉",
+     "path": "/xunmai%"
+    },
+    {
+     "by_country": "US:4",
+     "ips": 4,
+     "name": "本草",
+     "path": "/bencao%"
+    },
+    {
+     "by_country": "CN:3084, HK:2710, US:2556, BR:2393, SG:2253, MX:1181",
+     "ips": 14177,
+     "name": "方剂",
+     "path": "/fangji%"
+    },
+    {
+     "by_country": "CN:822, US:632, BR:178, BD:61, AR:44, PK:36",
+     "ips": 1773,
+     "name": "全文",
+     "path": "/text%"
+    }
+   ],
+   "window": "2026-11-20"
+  }
+ },
+ "generated_at": "2026-12-14T12:54:42.411004+08:00",
+ "key": "2026-W51",
+ "metrics": {
+  "cand_pending": {
+   "err": null,
+   "value": 5777
+  },
+  "daodu_total": {
+   "err": null,
+   "value": 1953
+  },
+  "formulas_books": {
+   "err": null,
+   "value": 1210
+  },
+  "formulas_names": {
+   "err": null,
+   "value": 44563
+  },
+  "formulas_total": {
+   "err": null,
+   "value": 98174
+  },
+  "graph_edges": {
+   "err": null,
+   "value": 161583
+  },
+  "graph_edges_tier1": {
+   "err": null,
+   "value": 1056
+  },
+  "graph_nodes": {
+   "err": null,
+   "value": 53453
+  },
+  "gufang_lib": {
+   "err": null,
+   "value": 0
+  },
+  "guji_visible": {
+   "err": null,
+   "value": 6925
+  },
+  "med_visible": {
+   "err": null,
+   "value": 60551
+  },
+  "pub_drift_ai_ok": {
+   "err": null,
+   "value": 0
+  },
+  "pub_drift_rows": {
+   "err": null,
+   "value": 0
+  },
+  "pub_v1_rows": {
+   "err": null,
+   "value": 86883
+  },
+  "pub_v2_gate": {
+   "err": null,
+   "value": 13431
+  },
+  "wiki_pages_facts": {
+   "err": null,
+   "value": 29114
+  },
+  "wiki_pages_published": {
+   "err": null,
+   "value": 28979
+  }
+ },
+ "period": "weekly",
+ "range": [
+  "2026-12-14",
+  "2026-12-20"
+ ],
+ "run_id": "49215454789",
+ "tables": {
+  "daodu_by_ver": {
+   "err": null,
+   "rows": [
+    {
+     "k": "daodu-v3-ragground",
+     "n": 898
+    },
+    {
+     "k": "daodu-v3-corpus-batch",
+     "n": 893
+    },
+    {
+     "k": "daodu-multi-v1",
+     "n": 162
+    }
+   ]
+  },
+  "med_by_collection": {
+   "err": null,
+   "rows": [
+    {
+     "k": "overseas",
+     "n": 33331
+    },
+    {
+     "k": "overseas_guji",
+     "n": 26934
+    },
+    {
+     "k": "fojing",
+     "n": 273
+    },
+    {
+     "k": "nonmed_junk",
+     "n": 13
+    }
+   ]
+  }
+ }
+}
