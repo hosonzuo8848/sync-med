@@ -4,16 +4,16 @@
   "tag": "v1.4.2"
  },
  "HKUDS/LightRAG": {
-  "published_at": "2026-12-06T16:37:47Z",
-  "tag": "v1.5.9rc1"
+  "published_at": "2026-12-09T14:37:25Z",
+  "tag": "v1.5.9rc2"
  },
  "PaddlePaddle/PaddleOCR": {
   "published_at": "2026-12-03T06:06:06Z",
   "tag": "v3.8.0"
  },
  "RapidAI/RapidOCR": {
-  "published_at": "2026-10-08T15:21:09Z",
-  "tag": "v3.10.0"
+  "published_at": "2026-12-08T03:03:06Z",
+  "tag": "v3.10.1"
  },
  "adbar/trafilatura": {
   "published_at": "2026-11-23T17:53:37Z",
@@ -24,23 +24,23 @@
   "tag": "v1.0.0-skills.2"
  },
  "infiniflow/ragflow": {
-  "published_at": "2026-11-06T12:31:31Z",
-  "tag": "v1.0.0"
+  "published_at": "2026-12-07T11:54:31Z",
+  "tag": "v1.1.0"
  },
  "microsoft/graphrag": {
   "published_at": "2026-10-08T18:28:43Z",
   "tag": "v3.3.0"
  },
  "opendatalab/MinerU": {
-  "published_at": "2026-12-01T14:18:54Z",
-  "tag": "mineru-4.3.0-released"
+  "published_at": "2026-12-13T08:36:14Z",
+  "tag": "mineru-4.4.6-released"
  },
  "unclecode/crawl4ai": {
   "published_at": "2026-11-20T09:46:52Z",
   "tag": "v0.9.6"
  },
  "vercel/satori": {
-  "published_at": "2026-12-01T12:19:49Z",
-  "tag": "0.64.3"
+  "published_at": "2026-12-13T05:23:42Z",
+  "tag": "0.65.0"
  }
 }
