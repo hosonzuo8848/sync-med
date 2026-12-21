@@ -47,6 +47,12 @@
   "note": "No API key stored by OmniRoute. The provider reads the local MiniMax Code profile to authenticate a run. You can also sign in to your MiniMax account from this ",
   "website": "https://www.minimax.io"
  },
+ "rosebud": {
+  "hasFree": false,
+  "noAuth": true,
+  "note": "Authorize the official Rosebud CLI on this server. Each connection has isolated credentials.",
+  "website": "https://rosebud.ai"
+ },
  "veoaifree-web": {
   "hasFree": true,
   "noAuth": true,
