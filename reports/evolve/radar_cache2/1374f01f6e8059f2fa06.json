@@ -1,0 +1,10 @@
+{
+ "module": "RAG向量检索",
+ "verdict": "adopt",
+ "metric": "检索召回率",
+ "how": "集成Elasticsearch作为后端搜索服务",
+ "effort": "中",
+ "current": "目前使用Meilisearch",
+ "beats": "在检索速度和扩展性上胜出",
+ "why": "Elasticsearch在分布式搜索和RESTful API方面表现卓越"
+}

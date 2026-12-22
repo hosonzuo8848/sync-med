@@ -1,0 +1,10 @@
+{
+ "module": "OCR产线",
+ "verdict": "skip",
+ "metric": "OCR转换准确率",
+ "how": "集成MinerU进行PDF到Markdown和JSON的转换",
+ "effort": "小",
+ "current": "目前使用Tesseract OCR进行PDF转换",
+ "beats": "在PDF布局检测、公式识别和表格提取方面",
+ "why": "MinerU在这些方面表现更优"
+}

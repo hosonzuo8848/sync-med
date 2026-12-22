@@ -1,0 +1,10 @@
+{
+ "module": "OCR产线",
+ "verdict": "skip",
+ "metric": "",
+ "how": "",
+ "effort": "",
+ "current": "我们该模块现在用的是什么",
+ "beats": "",
+ "why": "该项目为视频上传工具，与OCR产线模块无关"
+}

@@ -1,0 +1,10 @@
+{
+ "module": "知识图谱星图",
+ "verdict": "adopt",
+ "metric": "图谱构建效率",
+ "how": "使用MinHash/LSH进行实体消歧，提高索引速度",
+ "effort": "中",
+ "current": "目前使用自定义的图谱构建方法",
+ "beats": "在实体消歧和索引速度上",
+ "why": "MinHash/LSH在处理大规模数据集时表现更优"
+}

@@ -1,0 +1,10 @@
+{
+ "module": "OCR产线",
+ "verdict": "adopt",
+ "metric": "字符错误率",
+ "how": "集成PaddleOCR进行古籍扫描件文字识别",
+ "effort": "中",
+ "current": "目前使用Tesseract OCR",
+ "beats": "在字符错误率上预计有显著改善",
+ "why": "PaddleOCR在中文识别上表现优异"
+}

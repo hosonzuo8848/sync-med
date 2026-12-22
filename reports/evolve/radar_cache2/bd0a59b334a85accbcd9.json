@@ -1,0 +1,10 @@
+{
+ "module": "AI寻脉",
+ "verdict": "adopt",
+ "metric": "古籍辨证参阅报告生成效率",
+ "how": "集成superpowers库以增强调试和规划能力",
+ "effort": "中",
+ "current": "目前使用自研的调试和规划工具",
+ "beats": "在报告生成效率和调试速度上",
+ "why": "superpowers提供高效的TDD和调试工具，提升开发效率"
+}

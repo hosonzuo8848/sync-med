@@ -1,0 +1,10 @@
+{
+ "module": "前台阅读器",
+ "verdict": "adopt",
+ "metric": "Web服务器性能",
+ "how": "替换现有Nginx/Caddy为Caddy以提升性能",
+ "effort": "小",
+ "current": "Nginx/Caddy",
+ "beats": "启动速度、资源消耗、安全性",
+ "why": "Caddy提供自动HTTPS和更好的性能"
+}
