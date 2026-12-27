@@ -1,0 +1,10 @@
+{
+ "module": "前台阅读器",
+ "verdict": "skip",
+ "metric": "无",
+ "how": "Caddy 是一个 HTTP/1-2-3 服务器，不涉及阅读器功能",
+ "effort": "无",
+ "current": "无",
+ "beats": "无",
+ "why": "Caddy 是一个 Web 服务器，与阅读器模块无关"
+}

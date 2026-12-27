@@ -1,0 +1,10 @@
+{
+ "module": "AI寻脉",
+ "verdict": "adopt",
+ "metric": "调试工作流效率",
+ "how": "集成superpowers进行工作流调试和规划",
+ "effort": "中",
+ "current": "自研工作流调试工具",
+ "beats": "调试效率",
+ "why": "superpowers提供丰富的钩子和工作流纪律，有助于提高调试效率"
+}
