@@ -32,12 +32,12 @@
   "tag": "v3.3.0"
  },
  "opendatalab/MinerU": {
-  "published_at": "2026-12-13T08:36:14Z",
-  "tag": "mineru-4.4.6-released"
+  "published_at": "2026-12-26T20:15:16Z",
+  "tag": "mineru-4.5.6-released"
  },
  "unclecode/crawl4ai": {
-  "published_at": "2026-11-20T09:46:52Z",
-  "tag": "v0.9.6"
+  "published_at": "2026-12-24T11:57:08Z",
+  "tag": "v0.9.7"
  },
  "vercel/satori": {
   "published_at": "2026-12-18T06:01:25Z",
