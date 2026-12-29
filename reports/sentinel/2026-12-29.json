@@ -371,5 +371,380 @@
       "latest_created_at": "2026-12-24T06:16:57+00:00",
       "age_days": 4.54
     }
+  },
+  {
+    "checked_at_bj": "2026-12-29 11:03:21",
+    "alert_count": 0,
+    "alerts": [],
+    "cover": {
+      "name": "cover_real_ratio",
+      "ok": true,
+      "alert": false,
+      "total_sampled": 30,
+      "real_webp": 28,
+      "svg_generated": 1,
+      "svg_placeholder": 1,
+      "svg_other": 0,
+      "http_fail": 0,
+      "real_ratio": 0.9333,
+      "source_dist": {
+        "r2thumb": 28,
+        "(no-header,\u5373generated\u6587\u5b57\u5c01\u9762)": 1,
+        "fallback-svg": 1
+      },
+      "samples": [
+        {
+          "book_id": "0876-37",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 934,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi254-0003-13",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 773,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi026-0012-04",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 1081,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi365-0026-10",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 1719,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi023-0001-09",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 757,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi012-0001-27",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 814,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi031-0017-03",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 724,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi302-0132-97",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 978,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi308-0186-01",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 1131,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi302-0126-02",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 871,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi366-0002-62",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 1849,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "ndl-2547447",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 873,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "hdswl_13",
+          "status": 200,
+          "content_type": "image/svg+xml",
+          "x_source": "",
+          "x_cover_kind": "generated",
+          "elapsed_ms": 353,
+          "kind": "svg_generated(\u8bbe\u8ba1\u6b3e\u6587\u5b57\u5c01\u9762\u00b7\u975e\u6545\u969c)"
+        },
+        {
+          "book_id": "bsb11304696",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 649,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi137-0001-62",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 832,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "bie000-0001-4220",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 1295,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "bk-cb4755ec6c",
+          "status": 200,
+          "content_type": "image/svg+xml",
+          "x_source": "fallback-svg",
+          "x_cover_kind": "placeholder",
+          "elapsed_ms": 3028,
+          "kind": "svg_placeholder(\u771f\u964d\u7ea7)"
+        },
+        {
+          "book_id": "ndl-2562232",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 870,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "bie007-0001-54",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 674,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi072-0010-02",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 1261,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi308-0124-10",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 987,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi105-0001-004",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 721,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi034-0013-14",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 1132,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi307-0173-20",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 791,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "ndl-2539454",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 907,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi302-0024-22",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 846,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi364-0129-46",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 786,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi065-0009-04",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 811,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi301-0061-34",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 1109,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "ndl-2569355",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 709,
+          "kind": "real_webp"
+        }
+      ]
+    },
+    "pages": {
+      "name": "page_availability",
+      "targets": {
+        "home": {
+          "label": "\u9996\u9875 /",
+          "url": "https://gufangai.com/",
+          "status_list": [
+            200,
+            200,
+            200
+          ],
+          "median_ms": 617,
+          "item_count": null,
+          "alert": false
+        },
+        "overseas": {
+          "label": "\u6d77\u5916\u533b\u4e66\u5217\u8868 /api/library/overseas?agg=1",
+          "url": "https://gufangai.com/api/library/overseas?agg=1",
+          "status_list": [
+            200,
+            200,
+            200
+          ],
+          "median_ms": 1566,
+          "item_count": 35,
+          "alert": false
+        },
+        "overseas_guji": {
+          "label": "\u6d77\u5916\u53e4\u7c4d\u5217\u8868 /api/library/overseas-guji?agg=1",
+          "url": "https://gufangai.com/api/library/overseas-guji?agg=1",
+          "status_list": [
+            200,
+            200,
+            200
+          ],
+          "median_ms": 157,
+          "item_count": 35,
+          "alert": false
+        },
+        "daodu_list": {
+          "label": "AI\u5bfc\u8bfb\u5217\u8868 /api/daodu/list?limit=20",
+          "url": "https://gufangai.com/api/daodu/list?limit=20",
+          "status_list": [
+            200,
+            200,
+            200
+          ],
+          "median_ms": 571,
+          "item_count": 24,
+          "alert": false
+        }
+      },
+      "alert": false
+    },
+    "ai_search": {
+      "name": "ai_search",
+      "url": "https://gufangai.com/api/ai/search",
+      "status": 200,
+      "elapsed_ms": 3596,
+      "alert": false,
+      "evidence_count": 8,
+      "formula_count": 5,
+      "ok_field": true
+    },
+    "graph": {
+      "name": "graph",
+      "url": "https://gufangai.com/api/ai/graph",
+      "elapsed_ms": 1334,
+      "alert": false,
+      "nodes": 2092,
+      "links": 3200,
+      "prev_nodes": 2092,
+      "prev_links": 3200
+    },
+    "freshness": {
+      "name": "d1_freshness",
+      "alert": false,
+      "raw_value": "2026-12-29 03:03:39",
+      "latest_created_at": "2026-12-29T03:03:39+00:00",
+      "age_days": 0.0
+    }
   }
 ]
