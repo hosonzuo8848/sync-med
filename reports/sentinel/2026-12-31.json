@@ -371,5 +371,380 @@
       "latest_created_at": "2026-12-30T04:47:11+00:00",
       "age_days": 0.48
     }
+  },
+  {
+    "checked_at_bj": "2026-12-31 06:14:52",
+    "alert_count": 5,
+    "alerts": [
+      "page:overseas",
+      "page:overseas_guji",
+      "page:daodu_list",
+      "graph",
+      "freshness"
+    ],
+    "cover": {
+      "name": "cover_real_ratio",
+      "ok": true,
+      "alert": false,
+      "total_sampled": 30,
+      "real_webp": 27,
+      "svg_generated": 0,
+      "svg_placeholder": 0,
+      "svg_other": 0,
+      "http_fail": 3,
+      "real_ratio": 0.9,
+      "source_dist": {
+        "r2thumb": 27,
+        "(no-header,\u5373generated\u6587\u5b57\u5c01\u9762)": 3
+      },
+      "samples": [
+        {
+          "book_id": "zi309-0213-239",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 1158,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi307-0150-08",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 1001,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zzzsj31",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 815,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi310-0011-02",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 1453,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi302-0133-26",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 730,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi073-0005-03",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 1175,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi301-0082-06",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 713,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "bie000-0001-3840",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 1168,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "bie000-0001-630",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 756,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi303-0033-06",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 913,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "csxzq3",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 865,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi311-0204-05",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 849,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi255-0001-79",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 759,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi302-0084-02",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 705,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi307-0069-04",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 704,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi302-0024-33",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 1477,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi365-0003-221",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 677,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "bie000-0001-3502",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 1181,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi303-0287-03",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 1119,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "bie000-0001-2633",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 753,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "ndl-2580186",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 804,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "bie000-0001-4459",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 4540,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "bie006-0001-97",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 968,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi366-0008-04",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 917,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "nijl-100397347-v01",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 786,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi127-0002-64",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 847,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi299-0002-23",
+          "status": 200,
+          "content_type": "image/webp",
+          "x_source": "r2thumb",
+          "x_cover_kind": "page",
+          "elapsed_ms": 1003,
+          "kind": "real_webp"
+        },
+        {
+          "book_id": "zi253-0004-06",
+          "status": null,
+          "content_type": "",
+          "x_source": "",
+          "x_cover_kind": "",
+          "elapsed_ms": 15041,
+          "kind": "http_fail"
+        },
+        {
+          "book_id": "bie000-0001-2449",
+          "status": 500,
+          "content_type": "application/json",
+          "x_source": "",
+          "x_cover_kind": "",
+          "elapsed_ms": 180,
+          "kind": "http_fail"
+        },
+        {
+          "book_id": "fuji-RB00001165",
+          "status": 500,
+          "content_type": "application/json",
+          "x_source": "",
+          "x_cover_kind": "",
+          "elapsed_ms": 93,
+          "kind": "http_fail"
+        }
+      ]
+    },
+    "pages": {
+      "name": "page_availability",
+      "targets": {
+        "home": {
+          "label": "\u9996\u9875 /",
+          "url": "https://gufangai.com/",
+          "status_list": [
+            200,
+            200,
+            200
+          ],
+          "median_ms": 312,
+          "item_count": null,
+          "alert": false
+        },
+        "overseas": {
+          "label": "\u6d77\u5916\u533b\u4e66\u5217\u8868 /api/library/overseas?agg=1",
+          "url": "https://gufangai.com/api/library/overseas?agg=1",
+          "status_list": [
+            500,
+            500,
+            500
+          ],
+          "median_ms": 136,
+          "item_count": 0,
+          "alert": true
+        },
+        "overseas_guji": {
+          "label": "\u6d77\u5916\u53e4\u7c4d\u5217\u8868 /api/library/overseas-guji?agg=1",
+          "url": "https://gufangai.com/api/library/overseas-guji?agg=1",
+          "status_list": [
+            500,
+            500,
+            500
+          ],
+          "median_ms": 127,
+          "item_count": 0,
+          "alert": true
+        },
+        "daodu_list": {
+          "label": "AI\u5bfc\u8bfb\u5217\u8868 /api/daodu/list?limit=20",
+          "url": "https://gufangai.com/api/daodu/list?limit=20",
+          "status_list": [
+            500,
+            500,
+            500
+          ],
+          "median_ms": 111,
+          "item_count": 0,
+          "alert": true
+        }
+      },
+      "alert": true
+    },
+    "ai_search": {
+      "name": "ai_search",
+      "url": "https://gufangai.com/api/ai/search",
+      "status": 200,
+      "elapsed_ms": 1062,
+      "alert": false,
+      "evidence_count": 8,
+      "formula_count": 5,
+      "ok_field": true
+    },
+    "graph": {
+      "name": "graph",
+      "url": "https://gufangai.com/api/ai/graph",
+      "elapsed_ms": 149,
+      "alert": true,
+      "reason": "\u8bf7\u6c42\u5931\u8d25: status=500 err=None"
+    },
+    "freshness": {
+      "name": "d1_freshness",
+      "alert": true,
+      "reason": "D1\u67e5\u8be2\u5931\u8d25: 429 Client Error: Too Many Requests for url: https://api.cloudflare.com/client/v4/accounts/b7362ed77d212bab298a9ae8736c9868/d1/database/2db89d3b-e988-4577-a9e3-fb7c563af72f/query"
+    }
   }
 ]
